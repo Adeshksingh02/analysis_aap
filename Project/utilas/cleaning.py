@@ -8,6 +8,6 @@ def clean_data(df):
     df = df.drop_duplicates()
 
     # Fill missing values
-    df = df.fillna(method='ffill')
+    df = df.ffill()
 
     return df
