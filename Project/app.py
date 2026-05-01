@@ -11,7 +11,7 @@ st.title("AI Data Analyzer")
 file = st.file_uploader("Upload your dataset (CSV)", type=["csv"])
 
 if file:
-    df = pd.read_csv(file)
+    df = pd.read_csv(file, encoding = "latin1")
 
     st.subheader("Raw Data")
     st.write(df.head())
